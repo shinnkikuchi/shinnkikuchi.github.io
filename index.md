@@ -68,14 +68,14 @@ Draft available soon
 <br>
 with Shota Komatsu, Kentaro Nakajima, Kensuke Teshima, and Junichi Yamasaki
 <br>
-Draft available soon
+Draft available soon (pending data disclosure approval)
 <br>
 
 **7. "Growing Up Abroad: Returns on Capital in Foreign Affiliates"**
 <br>
 with  Michael Devereux, Ippei Fujiwara, Fangyuan Yi
 <br>
-Draft available soon
+Draft available soon (pending data disclosure approval)
 <br>
 
 
