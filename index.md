@@ -22,7 +22,7 @@ title: Home
 <a href="/files/research/slide-KIKUCHI-skill-trade.pdf" target="_blank">[Slide PDF]</a>
 <a href="/files/research/bib/KIKUCHI-skill-trade.html" target="_blank">[Bib]</a>
 <br>
-Submitted; Draft Updated in Aug 2026
+Draft Updated in Aug 2026
 <br>
 
 **2. "Granular Origins of Agglomeration"**
@@ -53,7 +53,7 @@ Submitted; Draft Updated in Oct. 2026
 <br>
 with  <a href="https://www.danielgoconnor.com" target="_blank">Daniel G O'Connor</a>
 <br>
-Submitted; Draft Updated in Dec. 2026
+Draft Updated in Dec. 2026
 <br>
 
 
