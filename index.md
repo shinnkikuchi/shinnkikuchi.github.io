@@ -59,9 +59,11 @@ Draft Updated in Dec. 2026
 
 **5. "Industries That Meet: Face-to-Face Contact, Colocation, and Trade"**
 <br>
+<a href="/files/research/KKNTY-bizcard.pdf" target="_blank">[Paper PDF]</a>
+<br>
 with Shota Komatsu, Kentaro Nakajima, Kensuke Teshima, and Junichi Yamasaki
 <br>
-Draft available soon (pending data disclosure approval)
+Draft Updated in Dec. 2026
 <br>
 
 **6. "Growing Up Abroad: Returns on Capital in Foreign Affiliates"**
