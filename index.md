@@ -47,13 +47,13 @@ with <a href="https://sites.google.com/site/sagirikitao/home" target="_blank">Sa
 Submitted; Draft Updated in Oct. 2026
 <br>
 
-**4. "Balassa–Samuelson: A Modern Treatment"**
+**4. "Revisiting Balassa–Samuelson: Theory and Evidence"**
 <br>
 <a href="/files/research/KO-BS.pdf" target="_blank">[Paper PDF]</a>
 <br>
 with  <a href="https://www.danielgoconnor.com" target="_blank">Daniel G O'Connor</a>
 <br>
-Draft Updated in Dec. 2026
+Submitted; Draft Updated in Dec. 2026
 <br>
 
 
