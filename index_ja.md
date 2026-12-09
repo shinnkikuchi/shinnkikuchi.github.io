@@ -30,17 +30,22 @@ permalink: /ja/
    1. <a href="https://www.shinnosuke-kikuchi.com/files/research/KIKUCHI-skill-trade.pdf" target="_blank">[英語論文PDF]</a>  2026年8月改訂
 
 2. 企業数の有限性に起因する規模の経済と、経済集積への帰結
-   1. <a href="https://www.shinnosuke-kikuchi.com/files/research/KIKUCHI-OCONNOR-granular-spatial.pdf" target="_blank">[英語論文PDF]</a> (joint with Daniel G O'Connor)  2026年8月改訂
+   1. <a href="https://www.shinnosuke-kikuchi.com/files/research/KIKUCHI-OCONNOR-granular-spatial.pdf" target="_blank">[英語論文PDF]</a> (joint with Daniel G O'Connor)  2026年11月改訂
    2. <a href="https://www.rieti.go.jp/jp/publications/nts/24e005.html" target="_blank">RIETI ノンテクニカル・サマリー</a>  2024年1月  
 
 3. 自動化への課税：教育水準や世代における格差拡大の観点
    1. <a href="https://www.shinnosuke-kikuchi.com/files/research/KK-ROBOT.pdf" target="_blank">[英語論文PDF]</a> (joint with Sagiri Kitao)  2026年10月改訂
 
-4. バラッサ・サミュエルソン仮説と実質為替の長期的変化：定性的な成功と定量的な限界
-   1. <a href="/files/research/KIKUCHI-BS.pdf" target="_blank">[英語論文PDF]</a> 2026年2月改訂
+4. バラッサ・サミュエルソン仮説の再検討：理論と実証
+   1. <a href="/files/research/KO-BS.pdf" target="_blank">[英語論文PDF]</a> (joint with Daniel G O'Connor)  2026年12月改訂
    2. <a href="https://www.rieti.go.jp/jp/publications/nts/26e012.html" target="_blank">RIETI ノンテクニカル・サマリー</a>  2026年2月
    3. <a href="https://www.nikkei.com/article/DGXZQOCD046LV0U6A300C2000000/" target="_blank">円安の根本原因は賃上げの停滞か　実質為替レートで新研究（日本経済新聞）</a>  2026年3月
 
+5. 産業間の対面接触と集積・貿易
+   1. <a href="/files/research/KKNTY-bizcard.pdf" target="_blank">[英語論文PDF]</a> (joint with Shota Komatsu, Kentaro Nakajima, Kensuke Teshima, and Junichi Yamasaki)  2026年12月改訂
+
+6. 海外現地法人の成長と資本収益率
+   1. (joint with Michael Devereux, Ippei Fujiwara, and Fangyuan Yi) データ公開の承認後に草稿を公開予定
 
 ## 政治経済学
 1. 極右政党の台頭､理由は｢世論右傾化｣ではない 極右ポピュリスト政党の支持率上昇要因を分析

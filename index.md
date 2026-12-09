@@ -50,6 +50,7 @@ Submitted; Draft Updated in Oct. 2026
 **4. "Revisiting Balassa–Samuelson: Theory and Evidence"**
 <br>
 <a href="/files/research/KO-BS.pdf" target="_blank">[Paper PDF]</a>
+<a href="/files/research/bib/KO-BS.html" target="_blank">[Bib]</a>
 <br>
 with  <a href="https://www.danielgoconnor.com" target="_blank">Daniel G O'Connor</a>
 <br>
@@ -60,6 +61,7 @@ Submitted; Draft Updated in Dec. 2026
 **5. "Industries That Meet: Face-to-Face Contact, Colocation, and Trade"**
 <br>
 <a href="/files/research/KKNTY-bizcard.pdf" target="_blank">[Paper PDF]</a>
+<a href="/files/research/bib/KKNTY-bizcard.html" target="_blank">[Bib]</a>
 <br>
 with Shota Komatsu, Kentaro Nakajima, Kensuke Teshima, and Junichi Yamasaki
 <br>
@@ -67,6 +69,8 @@ Draft Updated in Dec. 2026
 <br>
 
 **6. "Growing Up Abroad: Returns on Capital in Foreign Affiliates"**
+<br>
+<a href="/files/research/bib/Growing-Up-Abroad.html" target="_blank">[Bib]</a>
 <br>
 with  Michael Devereux, Ippei Fujiwara, Fangyuan Yi
 <br>
