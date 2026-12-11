@@ -9,7 +9,6 @@ title: Home
 
 ## Upcoming Talks
 
-- Hitotsubashi-Gakushuin Conference on International Trade & FDI (Tokyo) – Dec 2026
 - Canon Institute for Global Studies Year End Macroeconomics Conference (Tokyo) – Dec 2026
 - The Chinese University of Hong Kong – Mar 2027
 - Princeton University – Apr 2027
