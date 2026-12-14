@@ -116,7 +116,7 @@ Reject and Resubmit at Journal of Public Economics; Draft Updated in Aug. 2026
 <a href="/files/research/bib/KIKUCHI_JPN_techtrade_ineq.html" target="_blank">[Bib]</a>
 <a href="https://www.rieti.go.jp/jp/publications/dp/24e046.pdf" target="_blank">[RIETI Discussion Paper 24-E-046]</a>
 <br>
-Submitted; Draft Updated in Aug 2026
+Draft Updated in Aug 2026
 <br>
 
 **2. "Trends in National and Local Market Concentration in Japan: 1980-2020"**
