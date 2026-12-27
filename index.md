@@ -38,6 +38,7 @@ Submitted; Draft Updated in Nov 2026
 **3. "Taxing Automation? A Case for Redistribution across Skills and Generations"**
 <br>
 <a href="/files/research/KK-ROBOT.pdf" target="_blank">[Paper PDF]</a>
+<a href="/files/research/slide-KK-ROBOT.pdf" target="_blank">[Slide PDF]</a>
 <a href="/files/research/KK-ROBOT-old.pdf" target="_blank">[Earlier Version PDF]</a>
 <a href="/files/research/bib/KK-ROBOT.html" target="_blank">[Bib]</a>
 <br>
